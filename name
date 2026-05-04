@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+    <meta charset="UTF-8">
+    <title>ჩემი საიტი</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            margin: 0;
+        }
+        header {
+            background: #1e293b;
+            padding: 20px;
+        }
+        h1 {
+            margin: 0;
+        }
+        .box {
+            margin: 50px auto;
+            padding: 20px;
+            background: #334155;
+            width: 300px;
+            border-radius: 15px;
+        }
+        button {
+            background: #38bdf8;
+            border: none;
+            padding: 10px 20px;
+            color: black;
+            border-radius: 10px;
+            cursor: pointer;
+        }
+        button:hover {
+            background: #0ea5e9;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>ჩემი პირველი საიტი 🌍</h1>
+</header>
+
+<div class="box">
+    <p>მოგესალმები ჩემს საიტზე!</p>
+    <button onclick="showMessage()">დააჭირე აქ</button>
+</div>
+
+<script>
+function showMessage() {
+    alert("გილოცავ 😄 შენ შექმენი საიტი!");
+}
+</script>
+
+</body>
+</html>
